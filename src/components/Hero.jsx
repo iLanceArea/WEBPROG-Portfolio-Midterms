@@ -1,4 +1,4 @@
-import { hero, projects, achievements, skillList } from "../data/profile";
+import { hero, projects, certificates, skillList } from "../data/profile";
 import { ArrowRightIcon } from "./Icons";
 
 const base = import.meta.env.BASE_URL;
@@ -7,7 +7,7 @@ export default function Hero({ name }) {
   const stats = [
     { label: "Year level", value: "2nd" },
     { label: "Projects", value: projects.length },
-    { label: "Achievements", value: achievements.length },
+    { label: "Certificates", value: certificates.length },
     { label: "Skills", value: skillList.length },
   ];
 
